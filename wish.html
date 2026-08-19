@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>For Aysha Tabassum Najat</title>
+
+
+<!-- Google Fonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+>
+
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html,
+body{
+
+    width:100%;
+    height:100%;
+
+}
+
+
+body{
+
+    overflow:hidden;
+
+    background:#050308;
+
+    color:#fff;
+
+    font-family:"DM Sans",sans-serif;
+
+}
+
+
+/* =====================================================
+   MAIN APP
+===================================================== */
+
+.app{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    isolation:isolate;
+
+
+    background:
+
+    /* top ambient light */
+
+    radial-gradient(
+        ellipse 70% 55% at 50% -10%,
+        rgba(166,45,104,.28),
+        transparent 70%
+    ),
+
+    /* left light */
+
+    radial-gradient(
+        ellipse 45% 60% at 0% 50%,
+        rgba(117,24,76,.22),
+        transparent 70%
+    ),
+
+    /* right light */
+
+    radial-gradient(
+        ellipse 45% 60% at 100% 55%,
+        rgba(85,20,66,.22),
+        transparent 70%
+    ),
+
+    /* center */
+
+    radial-gradient(
+        ellipse 60% 70% at 50% 48%,
+        #30101f 0%,
+        #170914 42%,
+        #08050a 78%
+    );
+
+
+    box-shadow:
+
+        inset 0 0 180px
+        rgba(0,0,0,.85),
+
+        inset 0 0 70px
+        rgba(0,0,0,.55);
+
+}
+
+
+/* =====================================================
+   CINEMATIC CENTER LIGHT
+===================================================== */
+
+.app::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    left:50%;
+
+    top:48%;
+
+    transform:
+        translate(-50%,-50%);
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(255,83,165,.14),
+        rgba(255,83,165,.05) 30%,
+        transparent 70%
+    );
+
+    filter:blur(35px);
+
+    animation:
+        cinematicGlow 7s
+        ease-in-out
+        infinite
+        alternate;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+
+@keyframes cinematicGlow{
+
+    0%{
+
+        transform:
+            translate(-50%,-50%)
+            scale(.85);
+
+        opacity:.55;
+
+    }
+
+    100%{
+
+        transform:
+            translate(-50%,-50%)
+            scale(1.18);
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* =====================================================
+   TOP LIGHT BEAM
+===================================================== */
+
+.app::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:900px;
+
+    height:350px;
+
+    left:50%;
+
+    top:-180px;
+
+    transform:
+        translateX(-50%)
+        rotate(-4deg);
+
+    background:
+
+    linear-gradient(
+        180deg,
+        rgba(255,160,210,.08),
+        transparent
+    );
+
+    filter:blur(35px);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+
+/* =====================================================
+   STARS
+===================================================== */
+
+.stars{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+
+.star{
+
+    position:absolute;
+
+    width:2px;
+
+    height:2px;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,225,240,.9);
+
+    box-shadow:
+        0 0 5px
+        rgba(255,180,220,.7);
+
+    opacity:.2;
+
+    animation:
+        twinkle 4s
+        ease-in-out
+        infinite
+        alternate;
+
+}
+
+
+@keyframes twinkle{
+
+    0%{
+
+        opacity:.08;
+
+        transform:scale(.5);
+
+    }
+
+    50%{
+
+        opacity:.45;
+
+    }
+
+    100%{
+
+        opacity:.9;
+
+        transform:scale(1.5);
+
+    }
+
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.intro{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:100;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+
+    background:
+
+    radial-gradient(
+        circle at center,
+        rgba(95,22,61,.5),
+        transparent 48%
+    ),
+
+    #09060a;
+
+
+    transition:
+
+        opacity 1.2s ease,
+
+        transform 1.2s ease;
+
+}
+
+
+.intro.hide{
+
+    opacity:0;
+
+    transform:scale(1.08);
+
+    pointer-events:none;
+
+}
+
+
+/* =====================================================
+   ATN MRM
+===================================================== */
+
+.brand{
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(42px,9vw,82px);
+
+    font-weight:600;
+
+    letter-spacing:
+        clamp(6px,1.7vw,15px);
+
+    color:#fff;
+
+    text-shadow:
+
+        0 2px 20px
+        rgba(0,0,0,.6),
+
+        0 0 35px
+        rgba(225,86,155,.28);
+
+}
+
+
+.brand span{
+
+    display:inline-block;
+
+    color:#e66a9f;
+
+    margin:0 12px;
+
+    text-shadow:
+
+        0 0 20px
+        rgba(255,70,160,.8);
+
+    animation:
+        heartPulse 2.2s
+        ease-in-out
+        infinite;
+
+}
+
+
+@keyframes heartPulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+
+/* =====================================================
+   INTRO SUBTITLE
+===================================================== */
+
+.intro-subtitle{
+
+    margin-top:12px;
+
+    margin-bottom:42px;
+
+    font-size:10px;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    color:#c9a7b8;
+
+}
+
+
+/* =====================================================
+   OPEN BUTTON
+===================================================== */
+
+.open-btn{
+
+    position:relative;
+
+    padding:18px 40px;
+
+    border-radius:100px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.28);
+
+    background:
+
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.11),
+            rgba(255,255,255,.035)
+        );
+
+    color:#fff;
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size:12px;
+
+    font-weight:500;
+
+    letter-spacing:3px;
+
+    cursor:pointer;
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+
+        0 15px 45px
+        rgba(0,0,0,.35),
+
+        0 0 35px
+        rgba(216,78,143,.14),
+
+        inset 0 1px 0
+        rgba(255,255,255,.18);
+
+    transition:
+        .45s
+        cubic-bezier(.2,.8,.2,1);
+
+}
+
+
+.open-btn:hover{
+
+    transform:
+        translateY(-5px)
+        scale(1.05);
+
+    border-color:
+        rgba(255,150,205,.6);
+
+    box-shadow:
+
+        0 20px 55px
+        rgba(0,0,0,.45),
+
+        0 0 55px
+        rgba(222,66,143,.32),
+
+        inset 0 1px 0
+        rgba(255,255,255,.25);
+
+}
+
+
+/* =====================================================
+   ENVELOPE SCENE
+===================================================== */
+
+.envelope-scene{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:20;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:
+        opacity .9s ease;
+
+}
+
+
+.envelope-scene.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+
+/* =====================================================
+   ENVELOPE
+===================================================== */
+
+.envelope{
+
+    position:relative;
+
+    width:
+        min(360px,78vw);
+
+    height:
+        min(245px,55vw);
+
+    cursor:pointer;
+
+    perspective:1400px;
+
+    transition:
+        transform .8s ease;
+
+}
+
+
+/* hover */
+
+.envelope:hover{
+
+    transform:
+        translateY(-8px)
+        scale(1.015);
+
+}
+
+
+/* realistic shadow */
+
+.envelope::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:85%;
+
+    height:35px;
+
+    left:7.5%;
+
+    bottom:-28px;
+
+    background:
+        rgba(0,0,0,.65);
+
+    filter:blur(22px);
+
+    border-radius:50%;
+
+    transition:.8s;
+
+}
+
+
+.envelope:hover::before{
+
+    width:90%;
+
+    left:5%;
+
+    opacity:.8;
+
+}
+
+
+/* =====================================================
+   LETTER
+===================================================== */
+
+.letter{
+
+    position:absolute;
+
+    left:8%;
+
+    width:84%;
+
+    height:80%;
+
+    bottom:4%;
+
+    z-index:2;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #fffefd,
+            #f7edf1
+        );
+
+    color:#341525;
+
+    padding:27px;
+
+    border-radius:5px;
+
+    box-shadow:
+
+        0 25px 55px
+        rgba(0,0,0,.3),
+
+        0 5px 20px
+        rgba(0,0,0,.2),
+
+        inset 0 0 25px
+        rgba(130,40,80,.06);
+
+    transition:
+
+        transform 1.3s
+        cubic-bezier(.2,.8,.2,1);
+
+}
+
+
+.letter-mini{
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size:9px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    color:#9b5975;
+
+    margin-bottom:15px;
+
+}
+
+
+.letter-title{
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:32px;
+
+    line-height:1;
+
+}
+
+
+.letter-line{
+
+    width:55px;
+
+    height:1px;
+
+    margin-top:14px;
+
+    background:#c66b91;
+
+}
+
+
+/* =====================================================
+   ENVELOPE BODY
+===================================================== */
+
+.envelope-body{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    border-radius:8px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #a33b6b 0%,
+            #7a244f 38%,
+            #45152f 100%
+        );
+
+    box-shadow:
+
+        0 35px 90px
+        rgba(0,0,0,.55),
+
+        0 10px 35px
+        rgba(0,0,0,.4),
+
+        0 0 55px
+        rgba(221,65,139,.16),
+
+        inset 0 1px 0
+        rgba(255,255,255,.16);
+
+}
+
+
+/* glossy light */
+
+.envelope-body::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:140%;
+
+    height:100%;
+
+    left:-20%;
+
+    top:-50%;
+
+    transform:rotate(-12deg);
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.08),
+            transparent
+        );
+
+    animation:
+        envelopeLight 5s
+        ease-in-out
+        infinite;
+
+}
+
+
+@keyframes envelopeLight{
+
+    0%{
+
+        transform:
+            translateX(-35%)
+            rotate(-12deg);
+
+    }
+
+    100%{
+
+        transform:
+            translateX(35%)
+            rotate(-12deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   ENVELOPE FOLDS
+===================================================== */
+
+.envelope-body::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+            35deg,
+            transparent 49%,
+            rgba(255,255,255,.08) 50%,
+            transparent 51%
+        ),
+
+        linear-gradient(
+            -35deg,
+            transparent 49%,
+            rgba(0,0,0,.12) 50%,
+            transparent 51%
+        );
+
+}
+
+
+/* =====================================================
+   FLAP
+===================================================== */
+
+.flap{
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:60%;
+
+    z-index:5;
+
+    transform-origin:top;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #a83e6d,
+            #702046
+        );
+
+    clip-path:
+        polygon(
+            0 0,
+            100% 0,
+            50% 100%
+        );
+
+    transition:
+
+        transform 1.1s
+        cubic-bezier(.2,.8,.2,1);
+
+    backface-visibility:hidden;
+
+}
+
+
+/* =====================================================
+   OPEN ENVELOPE
+===================================================== */
+
+.envelope.open .flap{
+
+    transform:
+        rotateX(180deg);
+
+}
+
+
+.envelope.open .letter{
+
+    transform:
+        translateY(-145px);
+
+}
+
+
+/* =====================================================
+   CLICK HINT
+===================================================== */
+
+.click-hint{
+
+    margin-top:35px;
+
+    font-size:10px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    color:#c7a8b6;
+
+    opacity:.7;
+
+    animation:
+        hintPulse 2s infinite;
+
+}
+
+
+@keyframes hintPulse{
+
+    0%,100%{
+        opacity:.3;
+    }
+
+    50%{
+        opacity:.9;
+    }
+
+}
+
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.message{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:50;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:
+        opacity 1.5s ease;
+
+}
+
+
+.message.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+
+/* =====================================================
+   MESSAGE SMALL
+===================================================== */
+
+.message-small{
+
+    font-size:10px;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    color:#c89aaa;
+
+    opacity:0;
+
+    transform:
+        translateY(20px);
+
+}
+
+
+.message.active .message-small{
+
+    animation:
+        rise 1.2s
+        .4s
+        forwards;
+
+}
+
+
+/* =====================================================
+   NAME
+===================================================== */
+
+.message-name{
+
+    margin-top:20px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            34px,
+            8vw,
+            72px
+        );
+
+    font-weight:500;
+
+    line-height:1.15;
+
+    color:#fff;
+
+    opacity:0;
+
+    transform:
+        translateY(25px)
+        scale(.95);
+
+    text-shadow:
+
+        0 0 25px
+        rgba(255,120,180,.45);
+
+}
+
+
+.message.active .message-name{
+
+    animation:
+        nameReveal
+        1.6s
+        1s
+        forwards;
+
+}
+
+
+/* =====================================================
+   MESSAGE TEXT
+===================================================== */
+
+.message-text{
+
+    max-width:650px;
+
+    margin-top:30px;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            21px,
+            4vw,
+            31px
+        );
+
+    line-height:1.55;
+
+    color:#f7eaf0;
+
+    opacity:0;
+
+    transform:
+        translateY(25px);
+
+}
+
+
+.message.active .message-text{
+
+    animation:
+        rise
+        1.5s
+        2s
+        forwards;
+
+}
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes rise{
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+@keyframes nameReveal{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+            translateY(25px)
+            scale(.92);
+
+        letter-spacing:0;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+        letter-spacing:1px;
+
+    }
+
+}
+
+
+/* =====================================================
+   FINAL SCREEN
+===================================================== */
+
+.final{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:60;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:30px;
+
+
+    background:
+
+        radial-gradient(
+            ellipse at center,
+            rgba(103,25,65,.45),
+            transparent 55%
+        );
+
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:
+        opacity 1.5s ease;
+
+}
+
+
+.final.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+
+/* =====================================================
+   FINAL TITLE
+===================================================== */
+
+.final-title{
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            30px,
+            7vw,
+            65px
+        );
+
+    font-weight:600;
+
+    line-height:1.2;
+
+    color:#fff;
+
+    text-shadow:
+
+        0 2px 20px
+        rgba(0,0,0,.6),
+
+        0 0 35px
+        rgba(225,86,155,.35);
+
+    opacity:0;
+
+    transform:
+        translateY(30px);
+
+}
+
+
+.final.active .final-title{
+
+    animation:
+        rise
+        1.5s
+        .5s
+        forwards;
+
+}
+
+
+/* =====================================================
+   FINAL TEXT
+===================================================== */
+
+.final-text{
+
+    margin-top:25px;
+
+    max-width:650px;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            20px,
+            4vw,
+            30px
+        );
+
+    line-height:1.7;
+
+    color:#eadbe2;
+
+    opacity:0;
+
+    transform:
+        translateY(25px);
+
+}
+
+
+.final.active .final-text{
+
+    animation:
+        rise
+        1.5s
+        1.4s
+        forwards;
+
+}
+
+
+/* =====================================================
+   FLOATING PARTICLES
+===================================================== */
+
+.particle{
+
+    position:absolute;
+
+    bottom:-30px;
+
+    color:#d96a9d;
+
+    font-size:12px;
+
+    opacity:0;
+
+    animation:
+        float
+        7s
+        linear
+        forwards;
+
+    pointer-events:none;
+
+}
+
+
+@keyframes float{
+
+    0%{
+
+        transform:
+            translateY(0)
+            rotate(0);
+
+        opacity:0;
+
+    }
+
+    15%{
+
+        opacity:.7;
+
+    }
+
+    100%{
+
+        transform:
+            translateY(-110vh)
+            rotate(180deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+    .letter{
+
+        padding:20px;
+
+    }
+
+
+    .letter-title{
+
+        font-size:26px;
+
+    }
+
+
+    .envelope.open .letter{
+
+        transform:
+            translateY(-105px);
+
+    }
+
+
+    .intro-subtitle{
+
+        font-size:8px;
+
+        letter-spacing:3px;
+
+    }
+
+
+    .open-btn{
+
+        padding:
+            16px 28px;
+
+        font-size:10px;
+
+    }
+
+
+    .message-text{
+
+        font-size:21px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+    <!-- BACKGROUND STARS -->
+
+    <div
+        class="stars"
+        id="stars"
+    ></div>
+
+
+
+    <!-- =====================================
+         INTRO
+    ====================================== -->
+
+    <section
+        class="intro"
+        id="intro"
+    >
+
+
+        <div class="brand">
+
+            ATN
+
+            <span>♥</span>
+
+            MRM
+
+        </div>
+
+
+        <div class="intro-subtitle">
+
+            A LITTLE SURPRISE FOR SOMEONE SPECIAL
+
+        </div>
+
+
+        <button
+            class="open-btn"
+            onclick="start()"
+        >
+
+            OPEN YOUR SURPRISE
+
+        </button>
+
+
+    </section>
+
+
+
+    <!-- =====================================
+         ENVELOPE
+    ====================================== -->
+
+    <section
+        class="envelope-scene"
+        id="envelopeScene"
+    >
+
+
+        <div
+            class="envelope"
+            id="envelope"
+            onclick="openLetter()"
+        >
+
+
+            <!-- LETTER -->
+
+            <div class="letter">
+
+
+                <div class="letter-mini">
+
+                    A LETTER FOR YOU
+
+                </div>
+
+
+                <div class="letter-title">
+
+                    With All My Heart
+
+                </div>
+
+
+                <div class="letter-line"></div>
+
+
+            </div>
+
+
+
+            <!-- ENVELOPE BODY -->
+
+            <div class="envelope-body"></div>
+
+
+
+            <!-- FLAP -->
+
+            <div class="flap"></div>
+
+
+        </div>
+
+
+
+        <div
+            class="click-hint"
+            id="hint"
+        >
+
+            TAP THE LETTER TO OPEN
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =====================================
+         MAIN MESSAGE
+    ====================================== -->
+
+    <section
+        class="message"
+        id="message"
+    >
+
+
+        <div class="message-small">
+
+            FOR THE ONE I LOVE
+
+        </div>
+
+
+        <div class="message-name">
+
+            Aysha Tabassum Najat
+
+        </div>
+
+
+        <div class="message-text">
+
+            You are my love.<br>
+
+            You are my heart.<br>
+
+            I want you beside me,<br>
+
+            from now until the end of my life.
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =====================================
+         FINAL
+    ====================================== -->
+
+    <section
+        class="final"
+        id="final"
+    >
+
+
+        <div class="final-title">
+
+            Happy Birthday,<br>
+
+            Aysha Tabassum Najat
+
+        </div>
+
+
+        <div class="final-text">
+
+            May every beautiful thing in life<br>
+
+            find its way to you.
+
+            <br><br>
+
+            And wherever life takes us,<br>
+
+            I will always choose you.
+
+        </div>
+
+
+    </section>
+
+
+</div>
+
+
+
+<script>
+
+/* =====================================================
+   CREATE STARS
+===================================================== */
+
+const stars =
+document.getElementById("stars");
+
+
+for(let i = 0; i < 120; i++){
+
+    const star =
+        document.createElement("div");
+
+
+    star.className =
+        "star";
+
+
+    star.style.left =
+        Math.random() * 100 + "%";
+
+
+    star.style.top =
+        Math.random() * 100 + "%";
+
+
+    star.style.animationDelay =
+        Math.random() * 4 + "s";
+
+
+    star.style.opacity =
+        Math.random() * .7;
+
+
+    stars.appendChild(star);
+
+}
+
+
+
+/* =====================================================
+   START EXPERIENCE
+===================================================== */
+
+function start(){
+
+    const intro =
+        document.getElementById("intro");
+
+
+    const envelopeScene =
+        document.getElementById("envelopeScene");
+
+
+    intro.classList.add("hide");
+
+
+    setTimeout(()=>{
+
+        envelopeScene.classList.add("active");
+
+    },900);
+
+}
+
+
+
+/* =====================================================
+   OPEN LETTER
+===================================================== */
+
+let opened = false;
+
+
+function openLetter(){
+
+    if(opened){
+
+        return;
+
+    }
+
+
+    opened = true;
+
+
+    const envelope =
+        document.getElementById("envelope");
+
+
+    const hint =
+        document.getElementById("hint");
+
+
+    envelope.classList.add("open");
+
+
+    hint.style.opacity = "0";
+
+
+    /* Envelope moves away */
+
+    setTimeout(()=>{
+
+        envelope.style.transform =
+            "translateY(-10px) scale(.92)";
+
+    },1200);
+
+
+    /* Hide envelope */
+
+    setTimeout(()=>{
+
+        document
+            .getElementById("envelopeScene")
+            .style.opacity = "0";
+
+    },1800);
+
+
+    /* Show message */
+
+    setTimeout(()=>{
+
+        document
+            .getElementById("message")
+            .classList.add("active");
+
+
+        startParticles();
+
+    },2400);
+
+
+    /* Show final */
+
+    setTimeout(()=>{
+
+        document
+            .getElementById("message")
+            .classList.remove("active");
+
+
+        document
+            .getElementById("final")
+            .classList.add("active");
+
+    },9000);
+
+}
+
+
+
+/* =====================================================
+   FLOATING PARTICLES
+===================================================== */
+
+let particleStarted = false;
+
+
+function startParticles(){
+
+    if(particleStarted){
+
+        return;
+
+    }
+
+
+    particleStarted = true;
+
+
+    setInterval(()=>{
+
+
+        const particle =
+            document.createElement("div");
+
+
+        particle.className =
+            "particle";
+
+
+        particle.innerHTML =
+            Math.random() > .5
+            ? "✦"
+            : "·";
+
+
+        particle.style.left =
+            Math.random() * 100 + "vw";
+
+
+        particle.style.animationDuration =
+            (5 + Math.random() * 5) + "s";
+
+
+        particle.style.fontSize =
+            (8 + Math.random() * 10) + "px";
+
+
+        document
+            .querySelector(".app")
+            .appendChild(particle);
+
+
+        setTimeout(()=>{
+
+            particle.remove();
+
+        },10000);
+
+
+    },450);
+
+}
+
+</script>
+
+
+</body>
+
+</html>
